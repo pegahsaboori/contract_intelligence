@@ -1,0 +1,20 @@
+{
+    "dataset": "CUAD",
+    "version": "v1",
+    "total_files": 743,
+    "file_extensions": {
+        ".json": 1,
+        ".csv": 1,
+        ".xlsx": 29,
+        ".txt": 201,
+        ".pdf": 511
+    },
+    "pdf_count": 511,
+    "txt_count": 201,
+    "total_size_bytes": 159145956,
+    "total_size_mib": 151.77,
+    "empty_file_count": 0,
+    "empty_pdf_count": 0,
+    "empty_txt_count": 0,
+    "empty_files": []
+}
