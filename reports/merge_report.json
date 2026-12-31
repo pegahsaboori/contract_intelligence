@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "total_documents": 511,
+  "expected_pages": 9359,
+  "statistics": {
+    "successful_documents": 511,
+    "total_pages": 9359,
+    "pages_with_text": 9314,
+    "total_words": 4012829,
+    "extracted": 9174,
+    "pages_without_text": 45,
+    "needs_review": 172,
+    "blank_candidate": 13
+  },
+  "errors": []
+}

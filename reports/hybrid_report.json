@@ -1,0 +1,13 @@
+{
+  "statistics": {
+    "target_pages": 279,
+    "processed_documents": 77,
+    "extracted": 279,
+    "native_words": 54047,
+    "ocr_images": 164,
+    "ocr_words": 8201,
+    "image_extracted": 77,
+    "image_empty_extraction": 87
+  },
+  "errors": []
+}

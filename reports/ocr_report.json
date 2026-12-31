@@ -1,0 +1,11 @@
+{
+  "statistics": {
+    "target_pages": 7,
+    "processed_documents": 3,
+    "empty_extraction": 1,
+    "total_words": 1601,
+    "total_characters": 9639,
+    "extracted": 6
+  },
+  "errors": []
+}

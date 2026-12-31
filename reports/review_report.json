@@ -1,0 +1,14 @@
+{
+  "statistics": {
+    "target_pages": 187,
+    "processed_documents": 87,
+    "needs_review": 172,
+    "pages_with_text": 142,
+    "total_words": 1457,
+    "selected_native": 141,
+    "blank_candidate": 13,
+    "extracted": 2,
+    "selected_ocr": 1
+  },
+  "errors": []
+}

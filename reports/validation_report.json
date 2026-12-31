@@ -1,0 +1,16 @@
+{
+  "expected_documents": 511,
+  "total_files": 511,
+  "dataset_valid": true,
+  "statistics": {
+    "valid_documents": 511,
+    "total_pages": 9359,
+    "pages_with_text": 9314,
+    "extracted": 9174,
+    "needs_review": 172,
+    "blank_candidate": 13
+  },
+  "missing_document_ids": [],
+  "extra_document_ids": [],
+  "errors": []
+}

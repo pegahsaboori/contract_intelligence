@@ -1,0 +1,11 @@
+{
+  "total_documents": 511,
+  "statistics": {
+    "successful_documents": 511,
+    "extracted": 8887,
+    "total_characters": 30091982,
+    "total_words": 3955724,
+    "pending": 472
+  },
+  "errors": []
+}
